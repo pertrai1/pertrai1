@@ -10,8 +10,6 @@ Senior full-stack engineer with 10+ years across government, defense, healthcare
 
 More: [AI Projects](https://github.com/pertrai1/ai-projects) · [Mock Interview Coach](https://github.com/pertrai1/mock-interview-coach) · [AI Writing Detector](https://github.com/pertrai1/ai-writing-detector)
 
-**How I work:** spec first, tests and CI on every repo, decisions written down.
-
 **Find me:** [LinkedIn](https://linkedin.com/in/rsimpson2/)
 
 <sub>Currently building: agentic workflows and developer-experience tooling.</sub>

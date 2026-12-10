@@ -1,4 +1,4 @@
-### Hi, I'm Rob Simpson. I build full-stack and AI agent systems that ship reliably in production.
+### Hi, I'm Rob Simpson. I build full-stack and AI agent systems.
 
 Senior full-stack engineer with 10+ years across government, defense, healthcare and commercial work. Angular, React, TypeScript, .NET/C#, Node.js and Python, deployed on AWS with Docker-based CI/CD. Lately I build AI agents with budget controls, rate limiting and human-in-the-loop approval.
 
